@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  display: grid;
+  place-items: center;
+  min-height: 100svh;
+  background: #100102;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  width: min(100vw, 80svh, 876px);
+  container-type: inline-size;
+}
+
+article {
+  /* One design unit equals one pixel on the original 876px artboard. */
+  font-size: calc(100cqw / 876);
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  background:
+    radial-gradient(ellipse 70.71% 70.71% at 41% 93%, #ff2011, #dc0302c7 21%, transparent 51%),
+    radial-gradient(ellipse 70.71% 70.71% at 31% 52%, #ff8075, #ff2315 10%, #d203036e 29%, transparent 47%),
+    radial-gradient(ellipse 70.71% 70.71% at 61% 49%, #ff554b, #fb120d 14%, #b70305d9 32%, #73010375 54%, transparent 87%),
+    linear-gradient(134deg, #110102, #210102 45%, #080001);
+}
+
+article > * { position: absolute; margin: 0; }
+img { left: 63em; top: -50em; width: 846em; height: 1145em; }
+svg { left: 61em; top: 81em; width: 59em; }
+
+article::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(#1400006b, transparent 24% 60%, #0a00002b 81%, #05000052);
+}
+
+article > :not(img) { z-index: 2; white-space: nowrap; }
+header { left: 31.9em; top: 5em; font-size: 20em; line-height: 1.6; letter-spacing: -.035em; }
+
+h1 {
+  left: 2.34em;
+  top: 16.64em;
+  font-size: 50em;
+  font-weight: 400;
+  line-height: 1.28;
+  letter-spacing: -.068em;
+  text-transform: uppercase;
+}
+
+strong { position: absolute; left: 4.7255em; font-size: 1.02em; letter-spacing: -.06em; font-weight: 800; }
+p, span { left: 6.941em; font-size: 17em; line-height: 1.706; letter-spacing: -.034em; }
+p { top: 56.176em; }
+span {
+  top: 58.529em;
+  box-sizing: border-box;
+  width: 10.706em;
+  padding-left: .882em;
+  border: 1px solid #ffffffcd;
+  border-radius: 2em;
+}
+b { position: absolute; left: 5.72em; top: -.2em; font-size: 1.47em; font-weight: 400; line-height: 1.48; }
